@@ -1,7 +1,7 @@
 <?php
 // === SIMPLE PASSWORD PROTECTION ===
 session_start();
-$PASSWORD = 'S8u7!fG#k4XqR9zW'; // Change this after upload!
+$PASSWORD = 'password'; // Change this after upload!
 
 if (!isset($_SESSION['logged_in']) || $_SESSION['logged_in'] !== true) {
     if (isset($_POST['login_password']) && $_POST['login_password'] === $PASSWORD) {
