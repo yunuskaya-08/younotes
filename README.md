@@ -1,2 +1,2 @@
 # younotes
-a simple planner made in php
+a simple one-file planner made in php
